@@ -1,4 +1,4 @@
-# Who Carries the Health Burden in DC?
+# Where Is the Health Burden in DC?
 
 **DATS 2102: Data Visualization for Data Science, Final Project**
 **Author:** Afrah Beshir
@@ -24,7 +24,7 @@ Race is used only as geographic and historical context (a map of the share of Bl
 | `index.html` | The same notebook rendered with Quarto (this is the page GitHub Pages shows) |
 | `data/` | The three input files (see below) |
 | `data_dictionary.md` | Variables, units, definitions and transformations |
-| `slides.pdf` | The presentation slides |
+| `slides.pdf` | The presentation slides (made by me) |
 
 ## Data sources
 
@@ -64,16 +64,15 @@ All randomness (bootstraps and one jitter) uses a single seed (`SEED = 2026`), s
 
 The notebook explains these in full.
 
-## AI disclosure
+### AI Use Disclosure
 
-I used an AI assistant (Claude, by Anthropic) on this project. This follows the course AI policy.
+I used both Claude and ChatGPT throughout this project, mainly for coding assistance and debugging. I also used them to help build the notebook, understand the data and CDC methodology, catch potential issues in my analysis, and improve the explanations of my findings.
 
-| | AI assistant (Claude) | Me |
-|:--|:--|:--|
-| **Topic and data** | Suggested dataset options, explained the tradeoffs, and read the CDC's notes on how the health estimates are made | Chose the topic, downloaded the data, and filtered the CDC file to DC |
-| **Framing** | Pointed out that the PLACES numbers are modeled, so some comparisons would be misleading | Agreed to the framing: map the burden, test how reliable it is, use race as context only |
-| **Code** | Wrote and debugged the Python (data checks, joins, bootstraps, maps, charts, alt text, the interactive map) and re-checked the statistics when I asked for a second review | Ran the notebook on my computer and rendered it with Quarto |
-| **Writing** | Drafted the first version of the notebook text, the slide text and this README | Wrote the "Why I chose this topic" section, reviewed and edited the rest, and checked the numbers against the output |
-| **Slides and video** | Drafted the slide deck and a recording script | [edit: what you did, for example "recorded the presentation myself"] |
+| Area | AI assistance (Claude and ChatGPT) | My role |
+|---|---|---|
+| **Topic and data** | Helped explore possible datasets, understand their limitations, and review the CDC's PLACES methodology. | Chose the topic and research questions, selected and downloaded the datasets, and cleaned the data to include only DC census tracts. |
+| **Analytical approach** | Helped identify limitations and work through different ways to analyze the data, including bootstrapping and confidence intervals. | Decided which analyses to include, considered their limitations, and determined how to interpret and present the results. |
+| **Code and visualizations** | Helped write, edit, review, and debug Python code for cleaning and joining the data, statistical calculations, bootstrapping, maps, charts, and alt text. | Installed the necessary packages, ran the notebook on my computer, checked the outputs, and rendered the final HTML using Quarto in Visual Studio Code. |
+| **Writing and final project** | Helped revise explanations of the methods, findings, limitations, and figures. | Wrote the section explaining why I chose this topic, reviewed and edited the other sections, made the final decisions about how to present the findings, and created the presentation slides and GitHub repository. |
 
-I can explain each result and design choice, and any mistakes are mine.
+**Verification and responsibility:** I ran the analyses using the original datasets and project notebook. I checked the numbers in the text against the notebook outputs, which are summarized in Section 12 of the notebook. I also ran the final notebook on my computer and reviewed the rendered HTML myself. I am responsible for the final project and its conclusions, and I can explain the analyses, results, and design choices presented.
