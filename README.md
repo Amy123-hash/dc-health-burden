@@ -5,7 +5,7 @@
 
 Mapping chronic disease across DC's 206 census tracts, and asking how much confidence we can place in neighborhood-level estimates.
 
-**Live project (GitHub Pages):** [https://github.com/Amy123-hash/dc-health-burden]
+**Live project (GitHub Pages):** [https://amy123-hash.github.io/dc-health-burden/]
 **Slides:** [https://docs.google.com/presentation/d/1YXa4KWb1aY9Hh88naNVZQBsdoclOsbWKcubVYHjak5M/edit?usp=sharing]
 
 ## What this project asks
